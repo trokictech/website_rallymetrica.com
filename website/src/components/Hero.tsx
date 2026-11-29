@@ -24,9 +24,9 @@ export function Hero() {
         </div>
         <p className="mt-5 text-xs leading-5"><a href="#privacy" className="text-ink hover:underline">It’s your data. <span className="font-semibold text-accent">You own it.</span> ↗</a><span className="block text-muted">Matches live on your phone. Sharing is end-to-end encrypted.</span></p>
       </div>
-      <div className="relative mx-auto flex w-full max-w-[560px] items-start justify-between gap-4 sm:gap-6 lg:-mt-2">
+      <div className="relative mx-auto flex w-full max-w-[560px] items-start justify-between gap-4 sm:gap-6 lg:self-center lg:items-center">
         <div className="hero-glow pointer-events-none absolute -inset-x-16 top-10 bottom-0" aria-hidden="true" />
-        <div className="relative z-10 flex flex-col items-start gap-5 pt-8 sm:pt-16">
+        <div className="relative z-10 flex flex-col items-start gap-5 pt-8 sm:pt-16 lg:pt-0">
           <Mark className="h-[96px] w-[96px] sm:h-[176px] sm:w-[176px]" />
           <p className="hidden max-w-[200px] text-sm leading-6 text-muted sm:block">The score, the shots and the rallies — recorded from the side of the court, one tap per ball.</p>
         </div>
