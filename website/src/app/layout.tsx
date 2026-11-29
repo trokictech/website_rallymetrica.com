@@ -7,7 +7,7 @@ import { siteUrl } from '@/lib/site'
 const CF_BEACON_TOKEN: string = 'f4126de544884c4aa40865d602a02b85'
 
 const manrope = Manrope({ subsets: ['latin'], display: 'swap', variable: '--font-manrope' })
-const title = 'Rallymetrica · Record. Analyze. Improve.'
+const title = 'Rallymetrica · Tap. Analyze. Improve.'
 const description = 'Tennis match and practice tracking for players and coaches. Tap the points as they are played — in a match, a rally game or a serve session; Rallymetrica turns them into a report, a replay and a season of stats — and sends every point to your coach, live.'
 
 export const metadata: Metadata = {
