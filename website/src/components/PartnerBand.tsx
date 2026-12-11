@@ -42,7 +42,7 @@ export function PartnerBand() {
 
   return <section id="partners" aria-label="Rallymetrica analytics partners" className="pb-8 sm:pb-12">
     <Container>
-      <div className="partner-band" onMouseEnter={() => setHovered(true)} onMouseLeave={() => setHovered(false)} onFocusCapture={() => setFocused(true)} onBlurCapture={event => { if (!event.currentTarget.contains(event.relatedTarget)) setFocused(false) }}>
+      <div className="partner-band bg-surface/50" onMouseEnter={() => setHovered(true)} onMouseLeave={() => setHovered(false)} onFocusCapture={() => setFocused(true)} onBlurCapture={event => { if (!event.currentTarget.contains(event.relatedTarget)) setFocused(false) }}>
         <div className="partner-band-halves">
           <div className="partner-band-logos">
             <span className="partner-logo-box" role="img" aria-label="Rallymetrica"><Mark className="partner-rally-mark" /></span>
@@ -55,7 +55,7 @@ export function PartnerBand() {
             </ul>
           </div>
           <div className="partner-band-copy">
-            <p className="text-sm font-medium text-accent">{partner.relationship}</p>
+            <p className="text-sm font-medium tracking-[.12em] text-accent uppercase">{partner.relationship}</p>
             <p className="mt-2 text-lg leading-7 font-semibold tracking-tight text-ink"><a href={partner.href} target="_blank" rel="noopener noreferrer" className="hover:underline">{partner.name}</a></p>
           </div>
         </div>

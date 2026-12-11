@@ -29,7 +29,7 @@ button:not(:disabled), summary { cursor: pointer; }
 @keyframes offer-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.08); } }
 @media (prefers-reduced-motion: no-preference) { .offer-pulse { animation: offer-pulse 600ms ease-in-out 450ms 1; } }
 .hero-glow { background: radial-gradient(ellipse at center, var(--t-glow) 0, transparent 70%); }
-.partner-band { padding: 1.75rem 1.5rem; border-block: 1px solid var(--t-line); background: var(--t-glow); }
+.partner-band { padding: 1.75rem 1.5rem; border-block: 1px solid var(--t-line); }
 .partner-band-halves { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: stretch; }
 .partner-band-logos { display: flex; align-items: center; justify-content: center; gap: 1.5rem; padding: .5rem 1.5rem; }
 .partner-logo-box, .partner-team-logo { display: block; width: 4rem; height: 4rem; flex-shrink: 0; object-fit: contain; }
