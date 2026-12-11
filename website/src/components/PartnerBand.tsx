@@ -55,8 +55,8 @@ export function PartnerBand() {
             </ul>
           </div>
           <div className="partner-band-copy">
-            <p className="text-sm font-medium tracking-[.12em] text-accent uppercase">{partner.relationship}</p>
-            <p className="mt-2 text-lg leading-7 font-semibold tracking-tight text-ink"><a href={partner.href} target="_blank" rel="noopener noreferrer" className="hover:underline">{partner.name}</a></p>
+            <p className="text-base font-medium tracking-[.12em] text-accent uppercase">{partner.relationship}</p>
+            <p className="mt-2 text-2xl leading-8 font-semibold tracking-tight text-ink"><a href={partner.href} target="_blank" rel="noopener noreferrer" className="hover:underline">{partner.name}</a></p>
           </div>
         </div>
         {multiple && <div className="mt-5 flex items-center justify-center gap-3" role="group" aria-label="Partner scrolling controls">
