@@ -3,6 +3,9 @@ Every `<name>.png` · `<name>-light.png` the site shows (34 states + the two ali
 
 # Rallymetrica website assets
 
+## Emory University Men’s Tennis partnership (December 10, 2026)
+`public/partners/emory-athletics.svg` is the official athletics mark used on the Emory Men’s Tennis website, copied without changes from https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/emoryu.sidearmsports.com/images/responsive_2024/nav_logo_main.svg . Source: https://emoryathletics.com/sports/mens-tennis . The homepage Partner Band identifies Rallymetrica as the official analytics partner of Emory University Men’s Tennis; the relationship is specific to that team. Partner details are maintained in `src/lib/partners.ts`.
+
 Brand marks copied unchanged from `trokictech/rally`: `public/mark.svg` = `design/lib/design/logo-rm.svg` (the RM monogram, 256 viewBox), `public/wordmark.svg` is the same mark on the lockup’s artboard (the type is set live by Logo.tsx). The Header, Footer (Logo.tsx) and the Hero use mark.svg; `public/apple-touch-icon.png` (180 px) and `public/og.png` (1200 × 630, the link preview) are rendered from them.
 
 ## public/screens/paper*.png (Oct 18, 2026 — the report on paper)

@@ -29,6 +29,20 @@ button:not(:disabled), summary { cursor: pointer; }
 @keyframes offer-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.08); } }
 @media (prefers-reduced-motion: no-preference) { .offer-pulse { animation: offer-pulse 600ms ease-in-out 450ms 1; } }
 .hero-glow { background: radial-gradient(ellipse at center, var(--t-glow) 0, transparent 70%); }
+.partner-band { padding: 1.75rem 1.5rem; border-block: 1px solid var(--t-line); background: var(--t-glow); }
+.partner-band-halves { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: stretch; }
+.partner-band-logos { display: flex; align-items: center; justify-content: center; gap: 1.5rem; padding: .5rem 1.5rem; }
+.partner-logo-box, .partner-team-logo { display: block; width: 4rem; height: 4rem; flex-shrink: 0; object-fit: contain; }
+.partner-rally-mark { width: 100%; height: 100%; transform: scale(1.18); }
+.partner-cross { width: 1.5rem; height: 1.5rem; flex-shrink: 0; }
+.partner-logo-track { display: flex; width: 4rem; flex-shrink: 0; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.partner-logo-track::-webkit-scrollbar { display: none; }
+.partner-logo-slide { flex: 0 0 100%; scroll-snap-align: start; }
+.partner-logo-link { display: block; }
+.partner-logo-link:focus-visible { outline-offset: -2px; }
+.partner-band-copy { display: flex; flex-direction: column; justify-content: center; align-items: center; min-width: 0; min-height: 6rem; padding: .5rem 1.5rem; border-left: 1px solid var(--t-line); text-align: center; }
+.partner-scroll-control { min-width: 2.75rem; min-height: 2.75rem; border: 1px solid var(--t-line); border-radius: 999px; color: var(--t-ink); background: var(--t-surface); }
+@media (max-width: 639px) { .partner-band { padding: 1.5rem 1rem; } .partner-band-halves { grid-template-columns: minmax(0, 1fr); } .partner-band-logos { padding: .5rem 0 1.5rem; } .partner-band-copy { min-height: 0; padding: 1.5rem 0 .5rem; border-left: 0; border-top: 1px solid var(--t-line); } }
 .phone-shell { padding: 8px; border-radius: 36px; border: 1px solid var(--t-phone-border); background: var(--t-phone-shell); box-shadow: 0 30px 80px var(--t-shadow), inset 0 0 0 2px var(--t-phone-inset); }
 .phone-screen { position: relative; border-radius: 28px; overflow: hidden; background: #1b1c24; }
 /* the status bar the frame draws over the picture's blank top band (PhoneFrame › StatusBar): the capture's own width, 124/804 of it tall; the ink by the picture shown — light ink over a dark capture, the dark ink over a light one */

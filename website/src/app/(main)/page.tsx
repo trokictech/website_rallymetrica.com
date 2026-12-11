@@ -1,4 +1,5 @@
 import { Hero } from '@/components/Hero'
+import { PartnerBand } from '@/components/PartnerBand'
 import { PrimaryFeatures } from '@/components/PrimaryFeatures'
 import { PracticeFeatures } from '@/components/PracticeFeatures'
 import { CoachFeatures } from '@/components/CoachFeatures'
@@ -11,5 +12,5 @@ import { CallToAction } from '@/components/CallToAction'
 import { Faqs } from '@/components/Faqs'
 
 export default function Home() {
-  return <><Hero /><PrimaryFeatures /><StatsEngine /><PracticeFeatures /><CoachFeatures /><PatternFeatures /><Pricing /><PrivacyFeatures /><LearnPreview /><CallToAction /><Faqs /></>
+  return <><Hero /><PartnerBand /><PrimaryFeatures /><StatsEngine /><PracticeFeatures /><CoachFeatures /><PatternFeatures /><Pricing /><PrivacyFeatures /><LearnPreview /><CallToAction /><Faqs /></>
 }
